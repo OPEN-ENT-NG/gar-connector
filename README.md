@@ -21,6 +21,7 @@ L'application **gar-connector**, mise à disposition des lycées d'île-de-Franc
     "export-archive-path": "${garExportPath}data-compress/",
     "export-cron": "${garExportCron}",
     "id-ent" : "${garIdENT}",
+    "dev-mode": ${garDevMode},
     "control-group" : "RESP-AFFECT-GAR",
     "academy-prefix": "${academyPrefix}",
     "gar-ressources" : {
@@ -49,6 +50,7 @@ Dans votre springboard, vous devez inclure des variables d'environnement :
 garExportPath = ${String}
 garExportCron = ${String}
 garIdENT = ${String}
+garDevMode = Boolean (true : active le DevController et ajoute des ressources GAR d'exemple aux réponses ; false en production)
 academyPrefix = ${String}
 garRessourcesHost = ${String}
 garRessourcesCert = ${String}
