@@ -19,8 +19,8 @@
   },
   "homepage": "",
   "dependencies": {
-    "entcore": "dev",
-    "entcore-toolkit": "dev",
+    "entcore": "npm:@edifice.io/infra-front@dev",
+    "entcore-toolkit": "npm:@edifice.io/toolkit@dev",
     "@types/core-js": "0.9.42",
     "awesome-typescript-loader": "3.2.1",
     "core-js": "2.4.1",
